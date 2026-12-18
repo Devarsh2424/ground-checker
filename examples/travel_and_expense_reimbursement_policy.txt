@@ -1,0 +1,104 @@
+================================================================================
+TRAVEL & EXPENSE REIMBURSEMENT POLICY
+================================================================================
+
+Policy ID:      FIN-2026-04
+Version:        2.1
+Effective Date: January 1, 2027
+Review Cycle:   Annual (Next Review: December 1, 2027)
+Owner:          Finance & Operations Department
+Applies To:     All Full-Time, Part-Time, and Contract Employees (approx. 250 personnel)
+
+--------------------------------------------------------------------------------
+1. PURPOSE & SCOPE
+--------------------------------------------------------------------------------
+This policy establishes clear spending thresholds, approval workflows, and
+reimbursement timelines for business-related travel and out-of-pocket expenses.
+Adherence ensures budget predictability, audit compliance, and timely reimbursement.
+
+* Annual Travel Budget Cap: $1,250,000 (approximately $5,000 per employee per fiscal year).
+* Mandatory Pre-Approval: Any trip exceeding $750 in estimated total cost requires
+  written manager approval at least 7 business days prior to departure.
+
+--------------------------------------------------------------------------------
+2. TIERED EXPENSE LIMITS (DAILY & PER-ITEM CAPS)
+--------------------------------------------------------------------------------
+All amounts are listed in USD (or local equivalent at the daily corporate exchange
+rate) and exclude applicable local taxes and tips (tips capped at 18% for dining
+and ground transport).
+
+Tier 1: Domestic / Standard
+Tier 2: Major Metro / High-Cost (NYC, San Francisco, London, Tokyo, Singapore, Zurich)
+Tier 3: International
+
+Category                  | Tier 1  | Tier 2  | Tier 3  | Notes / Requirements
+--------------------------+---------+---------+---------+-----------------------------------------
+Lodging (per night)       | $175    | $275    | $325    | Standard room only; excludes mini-bar.
+Breakfast (per day)       | $20     | $25     | $30     | Only if not provided by hotel/event.
+Lunch (per day)           | $25     | $35     | $40     | Alcohol is not reimbursable at lunch.
+Dinner (per day)          | $45     | $60     | $75     | Max $25 alcohol allowance with clients.
+Daily Meal Total          | $90     | $120    | $145    | Itemized receipts required over $25.
+Rideshare / Taxi (/trip)  | $50     | $75     | $85     | Economy/Standard tier only.
+Rental Car (per day)      | $65     | $85     | $100    | Compact/mid-size; decline extra insurance.
+
+--------------------------------------------------------------------------------
+3. TRANSPORTATION & MILEAGE RATES
+--------------------------------------------------------------------------------
+* Airfare:
+  - Flights under 5 hours: Economy class only (target cap: $600 domestic).
+  - Flights 5 hours or longer: Economy Plus or Premium Economy permitted (up to $1,400).
+  - Flights 8 hours or longer (International): Business class requires VP-level
+    approval and must be booked at least 21 days in advance.
+* Personal Vehicle Mileage: Reimbursed at $0.70 per mile (or $0.43 per km), covering
+  fuel, wear and tear, and insurance. Trips exceeding 300 miles round-trip require
+  a cost comparison against a rental car or flight.
+* Rail: Standard/Coach class for trips under 4 hours.
+
+--------------------------------------------------------------------------------
+4. APPROVAL WORKFLOW & DELEGATION OF AUTHORITY
+--------------------------------------------------------------------------------
+Total Expense Report Value | Required Approver(s)                   | Approval SLA
+---------------------------+----------------------------------------+-----------------
+$0.01 - $500.00            | Direct Line Manager                    | 3 business days
+$500.01 - $2,500.00        | Direct Line Manager + Department Head  | 5 business days
+$2,500.01 - $10,000.00     | Department Head + Finance Controller   | 7 business days
+Over $10,000.00            | Chief Financial Officer (CFO)          | 10 business days
+
+--------------------------------------------------------------------------------
+5. SUBMISSION DEADLINES & REIMBURSEMENT TIMELINES
+--------------------------------------------------------------------------------
+1. Submission Window: Expense reports must be submitted within 15 calendar days
+   of trip completion or purchase date.
+2. Late Submissions: Reports submitted between 16 and 45 calendar days require
+   VP approval. Reports submitted after 45 calendar days are generally ineligible
+   for reimbursement (0% payout) unless an exception is granted for documented
+   emergencies.
+3. Receipt Threshold: Itemized digital receipts are required for 100% of expenses
+   exceeding $25.00 (or equivalent). Missing receipts require a signed Missing
+   Receipt Affidavit (limited to 3 per calendar year per employee).
+4. Payout Schedule: Approved reports are reimbursed via direct deposit within
+   10 business days of final Finance approval.
+
+--------------------------------------------------------------------------------
+6. NON-REIMBURSABLE EXPENSES (0% COVERAGE)
+--------------------------------------------------------------------------------
+The following items are strictly out-of-pocket:
+* Traffic fines, parking tickets, and toll violations.
+* Airline lounge memberships (unless traveling 12+ times per year with prior CFO approval).
+* Personal entertainment (in-flight movies, streaming subscriptions, spa services).
+* Travel insurance purchased independently outside the corporate portal.
+* Spousal or guest travel expenses.
+
+--------------------------------------------------------------------------------
+7. COMPLIANCE & AUDIT METRICS
+--------------------------------------------------------------------------------
+* Random Audit Rate: 15% of all submitted expense reports are randomly selected
+  for line-by-line audit by the Finance team.
+* Policy Violations: Minor unintentional overages (e.g., spending $10 over a meal
+  cap) are deducted from the final payout. Intentional falsification or repeated
+  violations (more than 3 warnings within a 12-month rolling period) may result
+  in revocation of corporate card privileges and disciplinary action.
+
+================================================================================
+END OF DOCUMENT
+================================================================================

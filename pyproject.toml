@@ -1,0 +1,7 @@
+[project]
+name = "ground-checker"
+version = "0.1.0"
+description = "Offline, rule-based policy claim verification"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
